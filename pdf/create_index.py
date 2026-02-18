@@ -38,6 +38,9 @@ def print_hhh(hhh):
         print()
 
 
+
+
+
 def read_file(filename):
     with open(filename, encoding='utf-8') as file:
         return file.readlines()
